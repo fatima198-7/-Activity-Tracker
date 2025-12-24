@@ -1,0 +1,58 @@
+@import './base.css';
+
+body {
+  display: flex;
+  /* align-items: top; */
+  justify-content: center;
+  overflow: hidden;
+  background-image: url('./wavy-lines.svg');
+  background-size: cover;
+  user-select: none;
+}
+
+.h2 {
+  font-size: 40px;
+  color: rgb(255, 174, 0);
+  font-weight: bold;
+}
+.input-container {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.input-c {
+  padding: 12px 10px;
+  outline: none;
+  width: 80%;
+}
+.addbtn {
+  width: 20%;
+}
+
+.liItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.delete {
+  position: relative;
+  right: 0;
+}
+.time {
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  align-content: center;
+  border: 1px solid rgb(255, 196, 0);
+  border-radius: 4px;
+  margin-top: 14px;
+  padding: 3px;
+}
